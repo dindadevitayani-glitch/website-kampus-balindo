@@ -1,0 +1,172 @@
+body {
+            /* font-family: 'Poppins', sans-serif; */
+           /* background-color: #f39c12; */
+
+
+        }
+
+        .navbar {
+            backdrop-filter: blur(10px);
+        }
+
+        .nav-link {
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #1470f9 !important;
+        }
+
+        .btn-custom {
+            background-color: #f39c12;
+            color: white;
+            border-radius: 30px;
+            padding: 10px 20px;
+        }
+
+        .btn-custom:hover {
+            background-color: #d35400;
+        }
+
+
+
+        /* NAVBAR DEFAULT (TRANSPARAN) */
+            #navbar {
+                transition: all 0.4s ease;
+                padding: 20px 0;
+            }
+
+            /* Saat scroll */
+            #navbar.scrolled {
+                background-color: rgba(0, 0, 0, 0.9);
+                padding: 10px 0;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            }
+
+            /* Text warna */
+            #navbar .nav-link,
+            #navbar .navbar-brand {
+                color: white;
+            }
+
+            /* Hover */
+            #navbar .nav-link:hover {
+                color: #f39c12;
+            }
+
+       .hero {
+        height: 100vh;
+        background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                    url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80');
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: center;
+    }
+
+        /* Card hover effect */
+        .card {
+            transition: 0.3s;
+            border-radius: 15px;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .profil-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                        url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Section spacing */
+        section {
+            overflow: hidden;
+        }
+
+        /* Card hover */
+        .shadow {
+            transition: 0.3s;
+        }
+
+        .shadow:hover {
+            transform: translateY(-5px);
+}
+
+/* Custom Style untuk Section Our Partners */
+.partner-logo {
+    
+    opacity: 0.6;
+    transition: all 0.3s ease-in-out;
+}
+
+.partner-logo:hover {
+    
+    opacity: 1;
+    transform: scale(1.05); /* Efek sedikit membesar saat di-hover (opsional) */
+}
+
+
+/* style program */
+
+/* Efek Hover Card Interaktif */
+.program-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.08);
+}
+.program-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.12) !important;
+}
+.program-img-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+.program-img-wrapper img {
+    transition: transform 0.5s ease;
+}
+.program-card:hover .program-img-wrapper img {
+    transform: scale(1.05);
+}
+
+/* Style Tombol Filter */
+.filter-nav .nav-link {
+    color: #60697b;
+    font-weight: 600;
+    border-radius: 30px;
+    padding: 8px 24px;
+    transition: all 0.3s ease;
+}
+.filter-nav .nav-link.active,
+.filter-nav .nav-link:hover {
+    background-color: #3f78e0;
+    color: #ffffff;
+}
+/* style kontak */
+
+/* Card & Contact Box Hover Effect */
+.contact-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08) !important;
+}
+
+/* Floating Input Style Enhancement */
+.form-floating > label {
+    color: #aab0bc;
+}
+.form-control:focus ~ label {
+    color: #3f78e0;
+}
+
+/* Map Rounded Container */
+.map-container {
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
