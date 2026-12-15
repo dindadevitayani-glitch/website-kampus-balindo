@@ -143,12 +143,12 @@
                                         </div>
 
                                         <div class="post-footer pt-3 border-top d-flex align-items-center justify-content-between gap-2">
-                                            <span class="fs-12 fw-medium text-muted text-nowrap flex-shrink-0">
+                                            <span class="fs-12 fw-medium text-muted text-nowrap shrink-0">
                                                 {{ $related->published_at ? $related->published_at->format('d M Y') : $related->created_at->format('d M Y') }}
                                             </span>
 
                                             <a href="{{ url('/news/' . $related->slug) }}"
-                                               class="btn btn-modern-blue btn-sm rounded-pill px-3 py-1 fw-semibold fs-12 text-nowrap flex-shrink-0">
+                                               class="btn btn-modern-blue btn-sm rounded-pill px-3 py-1 fw-semibold fs-12 text-nowrap shrink-0">
                                                 Baca Selengkapnya &rarr;
                                             </a>
                                         </div>

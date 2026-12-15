@@ -111,7 +111,7 @@
                 <h2 class="display-4 fw-bold text-dark mb-4">
                     Visi <span class="text-gradient-blue">Kami</span>
                 </h2>
-                <div class="section-ocean-gradient text-white border-0 rounded-4 shadow-lg p-6 p-md-8 flex-grow-1 d-flex flex-column justify-content-center">
+                <div class="section-ocean-gradient text-white border-0 rounded-4 shadow-lg p-6 p-md-8 grow d-flex flex-column justify-content-center">
                     <span class="badge hero-glass-badge rounded-pill px-3 py-1 mb-4 fs-10 text-uppercase fw-semibold align-self-start">
                         Komitmen Utama
                     </span>
@@ -153,7 +153,7 @@
                 <div class="d-flex flex-column gap-4">
                     @foreach($misiList as $misi)
                         <div class="bento-feature-card d-flex align-items-start p-4 p-md-5 rounded-4">
-                            <span class="display-6 fw-bold text-gradient-blue me-4 lh-1 flex-shrink-0">{{ $misi['no'] }}</span>
+                            <span class="display-6 fw-bold text-gradient-blue me-4 lh-1 shrink-0">{{ $misi['no'] }}</span>
                             <div>
                                 <h3 class="h5 fw-bold text-dark mb-1">{{ $misi['title'] }}</h3>
                                 <p class="text-muted fs-15 mb-0 lh-base">{{ $misi['desc'] }}</p>
@@ -175,7 +175,7 @@
             {{-- Foto Direktur Menyesuaikan Ukuran Card & Responsif --}}
             <div class="col-12 col-sm-10 col-md-8 col-lg-5 mx-auto d-flex" data-aos="fade-right">
                 <div class="card border-0 shadow-lg rounded-4 bg-white p-3 w-100 h-100 d-flex flex-column position-relative frame-blue-glow">
-                    <div class="position-relative flex-grow-1 w-100 rounded-3 overflow-hidden bg-light director-photo-box">
+                    <div class="position-relative grow w-100 rounded-3 overflow-hidden bg-light director-photo-box">
                         <img
                             src="{{ asset('img/photos/direktur.png') }}"
                             alt="Kadek Hendra Juli Hartawan - Direktur LPKS Balindo Paradiso"
@@ -243,12 +243,12 @@
                 <div class="filter-scroll-container position-relative">
                     <div class="filter-scroll-wrapper">
                         <div class="d-flex flex-nowrap justify-content-start justify-content-md-center align-items-center gap-2 filter-nav py-1 pe-6 pe-md-0" id="instructor-filters">
-                            <button type="button" class="btn filter-btn text-nowrap flex-shrink-0 active" data-filter="all">
+                            <button type="button" class="btn filter-btn text-nowrap shrink-0 active" data-filter="all">
                                 <span class="d-inline d-sm-none">Semua</span>
                                 <span class="d-none d-sm-inline">Semua Mata Kuliah</span>
                             </button>
                             @foreach($subjects as $subject)
-                                <button type="button" class="btn filter-btn text-nowrap flex-shrink-0" data-filter="{{ \Illuminate\Support\Str::slug($subject) }}">
+                                <button type="button" class="btn filter-btn text-nowrap shrink-0" data-filter="{{ \Illuminate\Support\Str::slug($subject) }}">
                                     {{ $subject }}
                                 </button>
                             @endforeach
@@ -327,14 +327,14 @@
             @forelse ($previewFasilitas as $item)
                 <div class="col-12 col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="{{ ($loop->index + 1) * 100 }}">
                     <a href="{{ url('/fasilitas') }}" class="card program-card border-0 shadow-lg rounded-4 w-100 bg-white p-2 text-decoration-none d-flex flex-column">
-                        <div class="card-img-top position-relative overflow-hidden rounded-3 ratio ratio-4x3 flex-shrink-0">
+                        <div class="card-img-top position-relative overflow-hidden rounded-3 ratio ratio-4x3 shrink-0">
                             <img
                                 src="{{ asset('storage/' . $item->gambar) }}"
                                 class="w-100 h-100 object-fit-cover news-thumb-zoom"
                                 alt="{{ $item->judul }}"
                             >
                         </div>
-                        <div class="card-body p-4 d-flex flex-column flex-grow-1">
+                        <div class="card-body p-4 d-flex flex-column grow">
                             <h3 class="mb-2 fw-bold fs-18 text-gradient-blue">{{ $item->judul }}</h3>
                             <p class="text-muted fs-14 mb-0 lh-base">{{ $item->deskripsi }}</p>
                         </div>

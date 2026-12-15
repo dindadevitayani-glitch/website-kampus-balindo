@@ -90,7 +90,7 @@
                                 @php $isMobileExtra = $loop->index >= $mobileLimit; @endphp
                                 <div class="col-6 col-md-4 col-lg-3 d-flex instructor-card-col {{ $isMobileExtra ? 'mobile-extra-item d-none d-md-flex' : '' }}">
                                     <div class="card program-card border-0 shadow-lg h-100 w-100 rounded-4 bg-white overflow-hidden p-2">
-                                        <div class="ratio ratio-1x1 rounded-3 overflow-hidden bg-light flex-shrink-0">
+                                        <div class="ratio ratio-1x1 rounded-3 overflow-hidden bg-light shrink-0">
                                             <img class="w-100 h-100 object-fit-cover instructor-photo"
                                                  src="{{ $instructor->photo ? asset('storage/' . $instructor->photo) : asset('img/avatars/t1.jpg') }}"
                                                  alt="{{ $instructor->name }}">

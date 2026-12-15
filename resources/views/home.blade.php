@@ -317,7 +317,7 @@
             <div class="col-lg-6" data-aos="fade-right">
                 {{-- Identitas Logo + Glass Badge --}}
                 <div class="d-flex align-items-center gap-3 mb-4">
-                    <div class="bg-white rounded-3 shadow-lg p-2 d-flex align-items-center justify-content-center flex-shrink-0 career-logo-box">
+                    <div class="bg-white rounded-3 shadow-lg p-2 d-flex align-items-center justify-content-center shrink-0 career-logo-box">
                         <img
                             src="{{ asset('img/photos/balindocareer.jpg') }}"
                             alt="Logo Balindo Career"
@@ -591,7 +591,7 @@
                                             </div>
 
                                             <div class="d-flex align-items-center text-start pt-4 mt-auto border-top border-white border-opacity-10">
-                                                <figure class="avatar w-11 h-11 me-3 mb-0 flex-shrink-0">
+                                                <figure class="avatar w-11 h-11 me-3 mb-0 shrink-0">
                                                     @if($testimonial->avatar)
                                                         <img src="{{ asset('storage/' . $testimonial->avatar) }}" class="rounded-circle object-fit-cover w-100 h-100" alt="{{ $testimonial->name }}">
                                                     @else

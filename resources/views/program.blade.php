@@ -56,13 +56,13 @@
             @forelse($program1Tahun as $index => $item)
                 <div class="col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="{{ $index * 100 }}">
                     <div class="card program-card shadow-lg border-0 w-100 h-100 overflow-hidden rounded-4 d-flex flex-column">
-                        <div class="program-img-wrapper ratio ratio-16x9 bg-light flex-shrink-0">
+                        <div class="program-img-wrapper ratio ratio-16x9 bg-light shrink-0">
                             <img src="{{ $item->image ? asset('storage/' . $item->image) : asset('img/photos/bg2.jpg') }}"
                                  alt="{{ $item->title }}"
                                  class="w-100 h-100 object-fit-cover">
                         </div>
 
-                        <div class="card-body p-6 d-flex flex-column flex-grow-1">
+                        <div class="card-body p-6 d-flex flex-column grow">
                             <div>
                                 <h3 class="card-title h4 fw-bold mb-2 text-gradient-blue">{{ $item->title }}</h3>
                                 <p class="text-muted fs-15 mb-5 lh-base">{{ $item->description }}</p>
@@ -175,19 +175,19 @@
             <div class="col-lg-6" data-aos="fade-left">
                 <div class="border-top">
                     <div class="d-flex align-items-center gap-4 py-4 border-bottom">
-                        <span class="fw-bold fs-20 text-gradient-blue flex-shrink-0" style="min-width: 2rem;">01</span>
+                        <span class="fw-bold fs-20 text-gradient-blue shrink-0" style="min-width: 2rem;">01</span>
                         <span class="fw-semibold text-dark fs-16">{{ __('Seragam Kuliah, Sepatu & Ikat Pinggang') }}</span>
                     </div>
                     <div class="d-flex align-items-center gap-4 py-4 border-bottom">
-                        <span class="fw-bold fs-20 text-gradient-blue flex-shrink-0" style="min-width: 2rem;">02</span>
+                        <span class="fw-bold fs-20 text-gradient-blue shrink-0" style="min-width: 2rem;">02</span>
                         <span class="fw-semibold text-dark fs-16">{{ __('Online Book') }}</span>
                     </div>
                     <div class="d-flex align-items-center gap-4 py-4 border-bottom">
-                        <span class="fw-bold fs-20 text-gradient-blue flex-shrink-0" style="min-width: 2rem;">03</span>
+                        <span class="fw-bold fs-20 text-gradient-blue shrink-0" style="min-width: 2rem;">03</span>
                         <span class="fw-semibold text-dark fs-16">{{ __('Biaya Middle Test dan Final Test') }}</span>
                     </div>
                     <div class="d-flex align-items-center gap-4 py-4 border-bottom">
-                        <span class="fw-bold fs-20 text-gradient-blue flex-shrink-0" style="min-width: 2rem;">04</span>
+                        <span class="fw-bold fs-20 text-gradient-blue shrink-0" style="min-width: 2rem;">04</span>
                         <span class="fw-semibold text-dark fs-16">{{ __('Uji Kompetensi dan Sertifikasi') }}</span>
                     </div>
                 </div>
@@ -212,7 +212,7 @@
             <a href="https://balindoparadiso.com" target="_blank" rel="noopener noreferrer" class="btn       btn-modern-blue btn-lg rounded-pill px-5 px-md-6 text-nowrap">
                     Daftar Sekarang
             </a>
-            <a href="{{ route('kontak') }}" class="btn btn-outline-white rounded-pill px-3 px-sm-5 px-md-6 py-2 py-sm-3 fs-14 fs-sm-16 fw-semibold text-nowrap flex-shrink-0">
+            <a href="{{ route('kontak') }}" class="btn btn-outline-white rounded-pill px-3 px-sm-5 px-md-6 py-2 py-sm-3 fs-14 fs-sm-16 fw-semibold text-nowrap shrink-0">
                 Hubungi Kami
             </a>
         </div>

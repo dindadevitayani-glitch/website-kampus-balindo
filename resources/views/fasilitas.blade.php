@@ -75,7 +75,7 @@
         @foreach ($itemsFasilitas as $item)
           <div class="col-12 col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="{{ ($loop->index % 3 + 1) * 100 }}">
             <div class="card program-card border-0 shadow-lg rounded-4 w-100 bg-white p-2 d-flex flex-column overflow-hidden">
-              <div class="card-img-top position-relative overflow-hidden rounded-3 ratio ratio-4x3 bg-light flex-shrink-0">
+              <div class="card-img-top position-relative overflow-hidden rounded-3 ratio ratio-4x3 bg-light shrink-0">
                 @if(!empty($item->gambar))
                   <img
                     src="{{ asset('storage/' . $item->gambar) }}"
@@ -91,7 +91,7 @@
                 @endif
               </div>
 
-              <div class="card-body d-flex flex-column flex-grow-1 p-4 p-md-5">
+              <div class="card-body d-flex flex-column grow p-4 p-md-5">
                 <h3 class="mb-2 fw-bold fs-20 text-dark">{{ $item->judul }}</h3>
                 <p class="text-muted fs-14 lh-base mb-0">{{ $item->deskripsi }}</p>
               </div>
@@ -118,7 +118,6 @@
 {{-- ================= CTA SECTION PENUTUP ================= --}}
 <section class="wrapper section-ocean-gradient text-white">
   <div class="container py-14 py-md-16 text-center position-relative z-2" data-aos="zoom-in">
-   
     <h2 class="display-4 fw-bold text-white mb-3">
       Siap Memulai Perjalanan <span class="text-gradient-ocean">Kariermu?</span>
     </h2>
@@ -126,10 +125,10 @@
       Bergabunglah bersama Balindo Paradiso dan persiapkan dirimu untuk berkarier di industri hospitality dan kapal pesiar internasional.
     </p>
     <div class="d-flex flex-nowrap justify-content-center align-items-center gap-2 gap-sm-3 hero-btn-group">
-      <a href="https://balindoparadiso.com" target="_blank" rel="noopener noreferrer" class="btn       btn-modern-blue btn-lg rounded-pill px-5 px-md-6 text-nowrap">
-             Daftar Sekarang
+      <a href="https://balindoparadiso.com" target="_blank" rel="noopener noreferrer" class="btn btn-modern-blue btn-lg rounded-pill px-5 px-md-6 text-nowrap shrink-0">
+        Daftar Sekarang
       </a>
-      <a href="{{ route('kontak') }}" class="btn btn-outline-white rounded-pill px-3 px-sm-5 px-md-6 py-2 py-sm-3 fs-14 fs-sm-16 fw-semibold text-nowrap flex-shrink-0">
+      <a href="{{ route('kontak') }}" class="btn btn-outline-white rounded-pill px-3 px-sm-5 px-md-6 py-2 py-sm-3 fs-14 fs-sm-16 fw-semibold text-nowrap shrink-0">
         Hubungi Kami
       </a>
     </div>

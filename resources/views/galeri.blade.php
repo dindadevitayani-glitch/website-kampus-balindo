@@ -29,13 +29,13 @@
                     <div class="filter-scroll-wrapper">
                         <div class="d-flex flex-nowrap justify-content-start justify-content-md-center align-items-center gap-2 filter-nav py-1 pe-6 pe-md-0" id="gallery-filters">
                             <button type="button"
-                                    class="btn btn-sm rounded-pill px-3 px-md-4 py-2 fs-12 fs-md-13 fw-semibold text-nowrap flex-shrink-0 gallery-filter-btn btn-modern-blue active"
+                                    class="btn btn-sm rounded-pill px-3 px-md-4 py-2 fs-12 fs-md-13 fw-semibold text-nowrap shrink-0 gallery-filter-btn btn-modern-blue active"
                                     data-filter="all">
                                 Semua Foto
                             </button>
                             @foreach($categories as $key => $label)
                                 <button type="button"
-                                        class="btn btn-sm rounded-pill px-3 px-md-4 py-2 fs-12 fs-md-13 fw-semibold text-nowrap flex-shrink-0 gallery-filter-btn btn-soft-primary text-primary"
+                                        class="btn btn-sm rounded-pill px-3 px-md-4 py-2 fs-12 fs-md-13 fw-semibold text-nowrap shrink-0 gallery-filter-btn btn-soft-primary text-primary"
                                         data-filter="{{ $key }}">
                                     {{ $label }}
                                 </button>
