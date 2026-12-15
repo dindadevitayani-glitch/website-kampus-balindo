@@ -1,172 +1,966 @@
-body {
-            /* font-family: 'Poppins', sans-serif; */
-           /* background-color: #f39c12; */
-
-
-        }
-
-        .navbar {
-            backdrop-filter: blur(10px);
-        }
-
-        .nav-link {
-            transition: 0.3s;
-        }
-
-        .nav-link:hover {
-            color: #1470f9 !important;
-        }
-
-        .btn-custom {
-            background-color: #f39c12;
-            color: white;
-            border-radius: 30px;
-            padding: 10px 20px;
-        }
-
-        .btn-custom:hover {
-            background-color: #d35400;
-        }
-
-
-
-        /* NAVBAR DEFAULT (TRANSPARAN) */
-            #navbar {
-                transition: all 0.4s ease;
-                padding: 20px 0;
-            }
-
-            /* Saat scroll */
-            #navbar.scrolled {
-                background-color: rgba(0, 0, 0, 0.9);
-                padding: 10px 0;
-                box-shadow: 0 5px 15px rgba(0,0,0,0.3);
-            }
-
-            /* Text warna */
-            #navbar .nav-link,
-            #navbar .navbar-brand {
-                color: white;
-            }
-
-            /* Hover */
-            #navbar .nav-link:hover {
-                color: #f39c12;
-            }
-
-       .hero {
-        height: 100vh;
-        background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
-                    url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80');
-        background-size: cover;
-        background-position: center;
-        display: flex;
-        align-items: center;
-    }
-
-        /* Card hover effect */
-        .card {
-            transition: 0.3s;
-            border-radius: 15px;
-        }
-
-        .card:hover {
-            transform: translateY(-10px);
-        }
-
-        .profil-hero {
-            height: 60vh;
-            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
-                        url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=80');
-            background-size: cover;
-            background-position: center;
-        }
-
-        /* Section spacing */
-        section {
-            overflow: hidden;
-        }
-
-        /* Card hover */
-        .shadow {
-            transition: 0.3s;
-        }
-
-        .shadow:hover {
-            transform: translateY(-5px);
+/* =========================================
+   1. GLOBAL & BASE
+========================================= */
+section.wrapper {
+    overflow-x: clip;
 }
 
-/* Custom Style untuk Section Our Partners */
+.card {
+    transition: 0.3s;
+    border-radius: 15px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.shadow {
+    transition: 0.3s;
+}
+
+.shadow:hover {
+    transform: translateY(-5px);
+}
+
+/* =========================================
+   2. HERO FIXED SLIDE & OVERLAYS
+========================================= */
+.hero-slide-fixed {
+    position: relative;
+    overflow: hidden;
+    clip-path: inset(0);
+    -webkit-clip-path: inset(0);
+}
+
+.hero-fixed-bg-img {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    object-position: center center;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.hero-slide-fixed > .container,
+.hero-slide-fixed > .hero-overlay-blue {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-slide-fixed > .hero-overlay-blue {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.hero-overlay-blue {
+    background: linear-gradient(
+        115deg,
+        rgba(6, 19, 38, 0.88) 0%,
+        rgba(15, 61, 138, 0.72) 55%,
+        rgba(14, 165, 233, 0.42) 100%
+    );
+}
+
+.hero-glass-badge {
+    background: rgba(56, 189, 248, 0.16);
+    border: 1px solid rgba(186, 230, 253, 0.35);
+    color: #e0f2fe !important;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    letter-spacing: 0.06em;
+}
+
+@media (max-width: 767.98px) {
+    .hero-glass-badge {
+        font-size: 0.68rem !important;
+        padding: 0.35rem 0.85rem !important;
+    }
+}
+
+/* =========================================
+   3. BRAND GRADIENTS, PILLS & BUTTONS
+========================================= */
+.text-gradient-blue {
+    display: inline-block;
+    background: linear-gradient(120deg, #0a2e6e 0%, #1d63ed 50%, #0ea5e9 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+.text-gradient-ocean {
+    background-image: linear-gradient(120deg, #0077b6 0%, #00b4d8 50%, #48cae4 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+.section-blue-mist {
+    background: linear-gradient(180deg, #f0f7ff 0%, #f8fbff 55%, #eef6ff 100%);
+}
+
+.section-ocean-gradient {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(56, 189, 248, 0.22), transparent 45%),
+        radial-gradient(circle at 85% 80%, rgba(29, 99, 237, 0.28), transparent 50%),
+        linear-gradient(145deg, #061326 0%, #0d274d 52%, #113a73 100%);
+}
+
+.section-ocean-gradient .program-hero-desc {
+    max-width: 740px;
+    font-size: clamp(0.95rem, 1.3vw, 1.125rem);
+    line-height: 1.7;
+}
+
+.section-pill-blue {
+    background: linear-gradient(135deg, rgba(15, 61, 138, 0.08), rgba(14, 165, 233, 0.14));
+    color: var(--bp-blue);
+    border: 1px solid rgba(14, 165, 233, 0.22);
+    border-radius: 999px;
+    padding: 0.4rem 1.1rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+a.btn-modern-blue,
+button.btn-modern-blue,
+.btn.btn-modern-blue {
+    background: linear-gradient(135deg, #0f3d8a 0%, #1d63ed 55%, #0ea5e9 100%) !important;
+    background-color: #1d63ed !important;
+    border: none !important;
+    color: #ffffff !important;
+    box-shadow: 0 8px 20px -6px rgba(14, 165, 233, 0.55) !important;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease !important;
+}
+
+a.btn-modern-blue:hover,
+button.btn-modern-blue:hover,
+.btn.btn-modern-blue:hover,
+a.btn-modern-blue:focus,
+.btn.btn-modern-blue:focus {
+    background: linear-gradient(135deg, #0a2e6e 0%, #1554d1 55%, #0284c7 100%) !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px -6px rgba(29, 99, 237, 0.65) !important;
+    filter: brightness(1.04);
+}
+
+/* =========================================
+   4. HOME SECTIONS (WHY US, PROGRAM SLIDER, PARTNERS, NEWS, TESTIMONIAL)
+========================================= */
+.frame-blue-glow {
+    border: 1px solid rgba(14, 165, 233, 0.22);
+    box-shadow: 0 20px 45px -15px rgba(15, 61, 138, 0.24) !important;
+}
+
+.image-caption-gradient {
+    background: linear-gradient(0deg, rgba(6, 19, 38, 0.9) 0%, rgba(6, 19, 38, 0.45) 65%, transparent 100%);
+}
+
+.bento-feature-card {
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid rgba(14, 165, 233, 0.16);
+    box-shadow: 0 10px 25px -12px rgba(15, 61, 138, 0.12);
+    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease, background 0.28s ease;
+}
+
+.bento-feature-card:hover {
+    transform: translateY(-5px);
+    background: #ffffff;
+    border-color: rgba(29, 99, 237, 0.35);
+    box-shadow: 0 16px 32px -12px rgba(29, 99, 237, 0.2);
+}
+
+@media (max-width: 767.98px) {
+    .bento-feature-card {
+        padding: 1.15rem !important;
+    }
+}
+
+.why-us-media-card {
+    min-height: 340px;
+}
+
+.why-us-media-img {
+    object-position: center 20%;
+    transition: transform 0.5s ease;
+}
+
+.why-us-media-card:hover .why-us-media-img {
+    transform: scale(1.03);
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .why-us-media-card {
+        min-height: 440px;
+        max-height: 500px;
+    }
+}
+
+@media (min-width: 992px) {
+    .why-us-media-card {
+        min-height: 100%;
+    }
+}
+
+/* Home Program Visual & Swiper Slider */
+.program-home-visual img {
+    transition: transform 0.6s ease;
+}
+
+.program-home-visual:hover img {
+    transform: scale(1.04);
+}
+
+.program-slide-caption {
+    background: linear-gradient(to top, rgba(7, 25, 56, 0.82) 0%, rgba(7, 25, 56, 0) 100%);
+    pointer-events: none;
+}
+
+.home-program-prev,
+.home-program-next {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+    color: #0d6efd;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.home-program-prev::after,
+.home-program-next::after {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.home-program-pagination .swiper-pagination-bullet {
+    background: #ffffff;
+    opacity: 0.65;
+}
+
+.home-program-pagination .swiper-pagination-bullet-active {
+    background: #ffffff;
+    opacity: 1;
+    width: 20px;
+    border-radius: 999px;
+}
+
+.program-slide-trigger {
+    cursor: pointer;
+    transition: padding-left 0.25s ease, background-color 0.25s ease;
+}
+
+.program-slide-trigger:hover {
+    padding-left: 0.5rem;
+    background-color: rgba(13, 110, 253, 0.04);
+}
+
+/* Balindo Career Section */
+.career-logo-box {
+    width: 60px;
+    height: 60px;
+}
+
+.career-fixed-bg {
+    background-image:
+        linear-gradient(135deg, rgba(10, 37, 64, 0.92) 0%, rgba(16, 62, 112, 0.88) 50%, rgba(14, 116, 144, 0.85) 100%),
+        url('/img/photos/kapalpesiar.avif');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+@media (max-width: 991.98px) {
+    .career-fixed-bg {
+        background-attachment: scroll;
+    }
+}
+
+/* Partners & Testimonials */
+.partner-banner-box {
+    background: linear-gradient(135deg, #ffffff 0%, #f1f8ff 100%);
+    border: 1px solid rgba(14, 165, 233, 0.18);
+    box-shadow: 0 18px 40px -18px rgba(15, 61, 138, 0.16);
+}
+
 .partner-logo {
-    
     opacity: 0.6;
     transition: all 0.3s ease-in-out;
 }
 
 .partner-logo:hover {
-    
     opacity: 1;
-    transform: scale(1.05); /* Efek sedikit membesar saat di-hover (opsional) */
+    transform: scale(1.05);
 }
 
+.testimonial-glass-card {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(125, 211, 252, 0.22);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 18px 36px -14px rgba(3, 10, 24, 0.45);
+    transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+}
 
-/* style program */
+.testimonial-glass-card:hover {
+    transform: translateY(-6px);
+    background: rgba(255, 255, 255, 0.11);
+    border-color: rgba(56, 189, 248, 0.48);
+}
 
-/* Efek Hover Card Interaktif */
+/* =========================================
+   5. SHARED PAGE CARDS & HERO OUTLINE BUTTONS
+========================================= */
 .program-card {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
-    border: 1px solid rgba(0,0,0,0.08);
+    border: 1px solid rgba(0, 0, 0, 0.08);
 }
+
 .program-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 15px 30px rgba(0,0,0,0.12) !important;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12) !important;
 }
+
 .program-img-wrapper {
     position: relative;
     overflow: hidden;
 }
-.program-img-wrapper img {
-    transition: transform 0.5s ease;
+
+.program-img-wrapper img,
+.instructor-photo,
+.fasilitas-img {
+    transition: transform 0.4s ease;
 }
-.program-card:hover .program-img-wrapper img {
+
+.program-card:hover .program-img-wrapper img,
+.program-card:hover .instructor-photo,
+.program-card:hover .fasilitas-img {
     transform: scale(1.05);
 }
 
-/* Style Tombol Filter */
-.filter-nav .nav-link {
-    color: #60697b;
-    font-weight: 600;
-    border-radius: 30px;
-    padding: 8px 24px;
-    transition: all 0.3s ease;
+.program-hero-section .btn-outline-white,
+.news-hero-section .btn-outline-white {
+    color: #ffffff !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.8) !important;
+    background: rgba(6, 19, 38, 0.28);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    transition: all 0.25s ease;
 }
-.filter-nav .nav-link.active,
-.filter-nav .nav-link:hover {
-    background-color: #3f78e0;
-    color: #ffffff;
-}
-/* style kontak */
 
-/* Card & Contact Box Hover Effect */
-.contact-card {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+.program-hero-section .btn-outline-white:hover,
+.news-hero-section .btn-outline-white:hover {
+    background: #ffffff !important;
+    color: var(--bp-royal) !important;
+    transform: translateY(-2px);
 }
+
+/* =========================================
+   6. ABOUT US PAGE
+========================================= */
+.about-hero-section {
+    min-height: 68vh;
+    display: flex;
+    align-items: center;
+}
+
+.about-hero-title {
+    max-width: 100%;
+    font-size: clamp(1.35rem, 3.65vw, 3.6rem) !important;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.about-hero-desc {
+    max-width: 100%;
+    font-size: clamp(0.85rem, 1.55vw, 1.4375rem) !important;
+    white-space: nowrap;
+}
+
+.about-cta-desc {
+    max-width: 720px;
+}
+
+.about-intro-img {
+    max-height: 480px;
+}
+
+.about-floating-card {
+    max-width: 240px;
+    background: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(10px);
+}
+
+@media (max-width: 575.98px) {
+    .about-hero-title {
+        font-size: 1.75rem !important;
+        white-space: normal;
+    }
+
+    .about-hero-desc {
+        font-size: 0.95rem !important;
+        white-space: normal;
+    }
+}
+
+.director-photo-box {
+    min-height: 360px;
+}
+
+.director-photo-img {
+    object-position: center 15%;
+}
+
+.director-quote-box {
+    background: linear-gradient(135deg, #ffffff 0%, #eef6ff 100%);
+    border-left: 4px solid var(--bp-blue);
+    box-shadow: 0 10px 25px -12px rgba(15, 61, 138, 0.14);
+}
+
+.instructor-card-modern {
+    background: #f8fbff;
+    border: 1px solid rgba(14, 165, 233, 0.14);
+    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease, background 0.28s ease;
+}
+
+.instructor-card-modern:hover {
+    transform: translateY(-6px);
+    background: #ffffff;
+    border-color: rgba(29, 99, 237, 0.32);
+    box-shadow: 0 14px 28px -12px rgba(15, 61, 138, 0.18);
+}
+
+.instructor-photo-zoom {
+    object-position: center 15%;
+    transition: transform 0.45s ease;
+}
+
+.instructor-card-modern:hover .instructor-photo-zoom {
+    transform: scale(1.06);
+}
+
+/* =========================================
+   7. PROGRAM PAGE & SUBTLE FEE STYLING
+========================================= */
+.program-hero-section {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+}
+
+.program-hero-desc {
+    max-width: 720px;
+}
+
+.program-horizontal-media {
+    min-height: 260px;
+}
+
+@media (max-width: 767.98px) {
+    .program-horizontal-media {
+        min-height: 220px;
+        max-height: 250px;
+    }
+}
+
+.program-fee-subtle {
+    color: #8394ad;
+    opacity: 0.72;
+    transition: opacity 0.25s ease, color 0.25s ease;
+}
+
+.program-card:hover .program-fee-subtle {
+    opacity: 0.9;
+    color: #5b6e8a;
+}
+
+.program-fee-subtle span:first-child {
+    font-size: 0.62rem;
+    letter-spacing: 0.05em;
+    margin-bottom: 1px;
+}
+
+.program-fee-subtle span:last-child {
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+/* =========================================
+   8. INSTRUCTOR & FASILITAS PAGES
+========================================= */
+.instructor-main-section {
+    padding-top: 5.5rem;
+}
+
+.instructor-filter-bar {
+    border-bottom: 1px solid rgba(14, 165, 233, 0.16);
+}
+
+.instructor-photo {
+    object-position: center 20%;
+}
+
+.instructor-cta-desc,
+.fasilitas-cta-desc {
+    max-width: 720px;
+}
+
+.fasilitas-hero-section {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+}
+
+.fasilitas-hero-desc {
+    max-width: 680px;
+}
+
+.fasilitas-img {
+    object-position: center;
+}
+
+.filter-scroll-container {
+    width: 100%;
+    position: relative;
+}
+
+.filter-scroll-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-x;
+}
+
+.filter-scroll-wrapper::-webkit-scrollbar {
+    display: none;
+}
+
+@media (max-width: 767.98px) {
+    .filter-scroll-container::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: 32px;
+        background: linear-gradient(to right, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.95));
+        pointer-events: none;
+        z-index: 2;
+    }
+}
+
+.filter-nav {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+.filter-nav .filter-btn {
+    background-color: #f0f7ff;
+    color: var(--bp-royal, #0f3d8a);
+    border: 1px solid rgba(14, 165, 233, 0.25);
+    border-radius: 999px !important;
+    font-weight: 600;
+    font-size: 0.875rem;
+    padding: 0.5rem 1.25rem;
+    line-height: 1.25;
+    transition: all 0.25s ease;
+}
+
+.filter-nav .filter-btn:hover {
+    background-color: #e0efff;
+    border-color: rgba(29, 99, 237, 0.45);
+    color: #1d63ed;
+    transform: translateY(-1px);
+}
+
+.filter-nav .filter-btn.active {
+    background: linear-gradient(135deg, #0f3d8a 0%, #1d63ed 55%, #0ea5e9 100%);
+    color: #ffffff;
+    border-color: transparent;
+    box-shadow: 0 4px 12px -3px rgba(29, 99, 237, 0.45);
+}
+
+@media (max-width: 767.98px) {
+    .instructor-main-section {
+        padding-top: 4.5rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .filter-nav .filter-btn {
+        font-size: 0.76rem;
+        padding: 0.4rem 0.9rem;
+    }
+}
+
+/* =========================================
+   9. NEWS & NEWS DETAIL PAGES
+========================================= */
+.news-hero-section {
+    min-height: 62vh;
+    display: flex;
+    align-items: center;
+}
+
+.news-hero-desc,
+.news-detail-cta-desc {
+    max-width: 720px;
+}
+
+.news-search-group {
+    border: 1px solid rgba(14, 165, 233, 0.22);
+}
+
+.news-search-group .form-control:focus {
+    box-shadow: none;
+}
+
+.post .card-body,
+.post .post-footer {
+    min-width: 0;
+}
+
+.news-detail-main-section {
+    padding-top: 5.5rem;
+}
+
+.news-detail-cover {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    max-height: 480px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.news-detail-cover .news-detail-img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 480px;
+    max-width: 100% !important;
+    object-fit: contain;
+    object-position: center 20%;
+    display: block;
+}
+
+.news-article-body img,
+.news-article-body iframe,
+.news-article-body table {
+    max-width: 100% !important;
+    height: auto !important;
+    border-radius: 12px;
+}
+
+.news-thumb-zoom {
+    transition: transform 0.45s ease;
+}
+
+/* Card berita & ukuran gambar menyesuaikan card secara responsif */
+.news-card-modern {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+}
+
+.news-card-media {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.news-card-media > a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.news-card-media img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.news-card-modern:hover .news-card-media img.news-thumb-zoom {
+    transform: scale(1.06);
+}
+
+.news-card-modern .card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+}
+
+.news-card-modern .post-content {
+    flex: 1 1 auto;
+}
+
+.news-card-modern .post-footer {
+    margin-top: auto;
+}
+
+@media (max-width: 767.98px) {
+    .news-detail-main-section {
+        padding-top: 4.5rem;
+    }
+
+    .news-detail-cover {
+        aspect-ratio: 4 / 3;
+        max-height: 300px;
+    }
+
+    .news-card-media {
+        aspect-ratio: 16 / 11;
+    }
+}
+
+/* =========================================
+   10. KONTAK PAGE
+========================================= */
+.contact-card {
+    background-color: #ffffff;
+    border-radius: 1rem;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
 .contact-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.08) !important;
+    box-shadow: 0 1rem 2.5rem rgba(30, 34, 40, 0.08) !important;
 }
 
-/* Floating Input Style Enhancement */
 .form-floating > label {
     color: #aab0bc;
 }
+
 .form-control:focus ~ label {
     color: #3f78e0;
 }
 
-/* Map Rounded Container */
-.map-container {
+.map-container,
+.map-wrapper {
     border-radius: 1rem;
     overflow: hidden;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    box-shadow: 0 0.5rem 1.75rem rgba(30, 34, 40, 0.07);
+    border: 1px solid rgba(164, 174, 198, 0.2);
+}
+
+section.kontak-hero-section {
+    overflow: visible !important;
+    min-height: 460px;
+    display: flex;
+    align-items: center;
+}
+
+.kontak-hero-container {
+    padding-top: 6.5rem;
+    padding-bottom: 9.5rem;
+}
+
+section.kontak-body-section {
+    overflow: visible !important;
+    position: relative;
+}
+
+.kontak-overlap-cards {
+    margin-top: -5.5rem;
+}
+
+.contact-info-top-line {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(14, 165, 233, 0.16) !important;
+}
+
+.contact-info-top-line::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #0f3d8a, #1d63ed, #0ea5e9);
+}
+
+.kontak-textarea {
+    min-height: 150px !important;
+}
+
+@media (max-width: 767.98px) {
+    section.kontak-hero-section {
+        min-height: 390px;
+    }
+
+    .kontak-hero-container {
+        padding-top: 5.5rem;
+        padding-bottom: 7.5rem;
+    }
+
+    .kontak-overlap-cards {
+        margin-top: -4rem;
+    }
+}
+
+/* =========================================
+   11. FOOTER MODERN
+========================================= */
+.footer-modern {
+    background: linear-gradient(135deg, #061326 0%, #0d274d 55%, #133b70 100%) !important;
+    position: relative;
+    overflow-x: clip;
+    color: #ffffff;
+}
+
+.footer-modern::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #1e62d0, #38bdf8, #1e62d0);
+    z-index: 2;
+}
+
+/* Logo Footer: menjaga proporsi & mencegah terpotong atau melebar berlebih */
+.footer-modern .footer-logo-link {
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+    line-height: 0;
+}
+
+.footer-modern .footer-logo-link img,
+.footer-modern .footer-logo {
+    display: block;
+    width: auto !important;
+    max-width: 100% !important;
+    height: 52px !important;
+    max-height: 52px !important;
+    object-fit: contain;
+}
+
+.footer-modern .footer-desc,
+.footer-modern .footer-muted {
+    color: rgba(255, 255, 255, 0.75);
+    line-height: 1.7;
+}
+
+.social-modern {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-modern a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff !important;
+    font-size: 1.1rem;
+    line-height: 1;
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.social-modern a:hover {
+    background: #2563eb;
+    border-color: #38bdf8;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(37, 99, 235, 0.4);
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: rgba(255, 255, 255, 0.75) !important;
+    text-decoration: none;
+    transition: all 0.25s ease;
+    display: inline-block;
+}
+
+.footer-links a:hover {
+    color: #ffffff !important;
+    transform: translateX(5px);
+}
+
+.footer-contact-link {
+    color: rgba(255, 255, 255, 0.75) !important;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.footer-contact-link:hover {
+    color: #ffffff !important;
+}
+
+.footer-divider {
+    border-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Penyesuaian layar tablet & ponsel */
+@media (max-width: 767.98px) {
+    .footer-modern .footer-logo-link img,
+    .footer-modern .footer-logo {
+        height: 44px !important;
+        max-height: 44px !important;
+    }
+
+    .social-modern a {
+        width: 36px;
+        height: 36px;
+    }
+}
+
+@media (max-width: 399.98px) {
+    .footer-modern .footer-logo-link img,
+    .footer-modern .footer-logo {
+        height: 38px !important;
+        max-height: 38px !important;
+    }
+}
+
+.news-detail-cover.news-detail-cover--unclipped {
+    aspect-ratio: auto;
+    max-height: none;
+    padding: 0.75rem;
+}
+
+.news-detail-cover.news-detail-cover--unclipped .news-detail-img {
+    width: auto !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: 540px;
+    object-fit: contain;
+    margin: 0 auto;
 }

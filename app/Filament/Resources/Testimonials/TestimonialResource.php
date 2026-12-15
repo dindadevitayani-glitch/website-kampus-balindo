@@ -19,7 +19,7 @@ class TestimonialResource extends Resource
 
     // v4 mengharuskan label teks tetap menggunakan ?string
     protected static ?string $navigationLabel = 'Testimonials';
-    
+    protected static \UnitEnum|string|null $navigationGroup = 'Kelola Konten';
     protected static ?string $pluralLabel = 'Testimonials';
 
     public static function form(\Filament\Schemas\Schema $schema): \Filament\Schemas\Schema

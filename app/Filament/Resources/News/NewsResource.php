@@ -22,8 +22,8 @@ class NewsResource extends Resource
     protected static ?string $model = News::class;
 
     protected static \BackedEnum|string|null $navigationIcon = 'heroicon-o-newspaper';
-    protected static \UnitEnum|string|null $navigationGroup = 'Manajemen Konten';
     protected static ?string $pluralModelLabel = 'Berita & Artikel';
+    protected static \UnitEnum|string|null $navigationGroup = 'Kelola Konten';
 
     public static function form(Schema $schema): Schema
     {
@@ -75,7 +75,8 @@ class NewsResource extends Resource
                                     ->label('Gambar Utama')
                                     ->image()
                                     ->directory('news')
-                                    ->maxSize(2048),
+                                    ->maxSize(2048)
+                                    ->rules([]),
 
                                 Forms\Components\DatePicker::make('published_at')
                                     ->label('Tanggal Terbit')

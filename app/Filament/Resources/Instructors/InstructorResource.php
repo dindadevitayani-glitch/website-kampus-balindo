@@ -12,7 +12,7 @@ class InstructorResource extends Resource
 
     // Menggunakan tipe BackedEnum|string|null sesuai standar Filament v4+
     protected static \BackedEnum|string|null $navigationIcon = 'heroicon-o-user-group';
-
+    protected static \UnitEnum|string|null $navigationGroup = 'Kelola Konten';
     protected static ?string $navigationLabel = 'Instruktur';
     
     protected static ?string $pluralLabel = 'Instruktur';

@@ -16,7 +16,7 @@ class FasilitasResource extends Resource
 
     // v4 mengharuskan label teks tetap menggunakan ?string
     protected static ?string $navigationLabel = 'Fasilitas Kampus';
-    
+    protected static \UnitEnum|string|null $navigationGroup = 'Kelola Konten';
     protected static ?string $pluralLabel = 'Fasilitas Kampus';
 
     public static function form(\Filament\Schemas\Schema $schema): \Filament\Schemas\Schema
