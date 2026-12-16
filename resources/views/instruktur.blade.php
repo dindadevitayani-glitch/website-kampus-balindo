@@ -163,7 +163,7 @@
             <a href="https://balindoparadiso.com" class="btn btn-modern-blue btn-lg rounded-pill px-5 px-md-6 text-nowrap">
                 Daftar Sekarang
             </a>
-            <a href="{{ route('kontak') }}" class="btn btn-outline-white rounded-pill px-3 px-sm-5 px-md-6 py-2 py-sm-3 fs-14 fs-sm-16 fw-semibold text-nowrap flex-shrink-0">
+            <a href="{{ route('kontak') }}" class="btn btn-outline-white rounded-pill px-3 px-sm-5 px-md-6 py-2 py-sm-3 fs-14 fs-sm-16 fw-semibold text-nowrap shrink-0">
                 Hubungi Kami
             </a>
         </div>
