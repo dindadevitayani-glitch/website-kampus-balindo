@@ -286,6 +286,10 @@ a.btn-modern-blue:focus,
         background-attachment: scroll;
     }
 }
+.btn-balindo-ig {
+    max-width: 100%;
+    white-space: normal; /* Membantu teks turun baris di layar sangat kecil */
+}
 
 /* Partners & Testimonials */
 .partner-banner-box {

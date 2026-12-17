@@ -27,11 +27,11 @@
 
                                 {{-- Wrapper Tombol Tetap 1 Baris di Semua Layar --}}
                                 <div class="d-flex flex-nowrap align-items-center gap-2 gap-sm-3 justify-content-center justify-content-lg-start hero-btn-group animate__animated animate__slideInUp">
-                                    <a href="https://balindoparadiso.com" class="btn btn-modern-blue btn-lg rounded-pill px-5 px-md-6 text-nowrap">
-                                        Daftar Sekarang
+                                    <a href="https://balindoparadiso.com" target="_blank" rel="noopener noreferrer" class="btn       btn-modern-blue btn-lg rounded-pill px-5 px-md-6 text-nowrap">
+                                            Daftar Sekarang
                                     </a>
-                                    <a href="{{ route('program') }}" class="btn btn-lg btn-outline-white rounded-pill px-4 px-sm-5 px-md-6 text-nowrap">
-                                        Jelajahi Program
+                                    <a href="{{ route('program') }}" class="btn btn-outline-white rounded-pill px-3 px-sm-5 px-md-6 py-2 py-sm-3 fs-14 fs-sm-16 fw-semibold text-nowrap shrink-0">
+                                        Jelajahi Program    
                                     </a>
                                 </div>
                             </div>
@@ -341,11 +341,11 @@
 
                 <div class="d-flex flex-wrap align-items-center gap-4">
                     <a href="https://www.instagram.com/balindocareer?dmpr=bDY3YXVkcWtjYzUy"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="btn btn-lg btn-outline-white rounded-pill px-6 py-3 fw-semibold d-inline-flex align-items-center gap-2">
-                        <i class="uil uil-instagram fs-20"></i>
-                        <span>Kunjungi Instagram Balindo Career</span>
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline-white rounded-pill px-4 px-sm-5 py-3 fw-semibold d-inline-flex align-items-center gap-2 mw-100 text-start">
+                        <i class="uil uil-instagram fs-20 shrink-0"></i>
+                        <span class="text-break">Kunjungi Instagram Balindo Career</span>
                     </a>
                     <span class="fs-14 text-white-50 fw-medium d-inline-flex align-items-center">
                         <i class="uil uil-check-circle text-gradient-ocean fs-20 me-2"></i> Update Rekrutmen Resmi
